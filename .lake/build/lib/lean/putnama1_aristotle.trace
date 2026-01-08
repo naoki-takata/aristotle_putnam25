@@ -1,0 +1,59 @@
+{"synthetic": false,
+ "outputs":
+ {"o": ["10378757322312658497"],
+  "i": "159921757561657690",
+  "c": "9065268292671600052"},
+ "log":
+ [{"message":
+   ".> LEAN_PATH=/Users/naoki/dev/math/20260108/.lake/packages/Cli/.lake/build/lib/lean:/Users/naoki/dev/math/20260108/.lake/packages/batteries/.lake/build/lib/lean:/Users/naoki/dev/math/20260108/.lake/packages/Qq/.lake/build/lib/lean:/Users/naoki/dev/math/20260108/.lake/packages/aesop/.lake/build/lib/lean:/Users/naoki/dev/math/20260108/.lake/packages/proofwidgets/.lake/build/lib/lean:/Users/naoki/dev/math/20260108/.lake/packages/importGraph/.lake/build/lib/lean:/Users/naoki/dev/math/20260108/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/Users/naoki/dev/math/20260108/.lake/packages/plausible/.lake/build/lib/lean:/Users/naoki/dev/math/20260108/.lake/packages/mathlib/.lake/build/lib/lean:/Users/naoki/dev/math/20260108/.lake/build/lib/lean /Users/naoki/.elan/toolchains/leanprover--lean4---v4.24.0/bin/lean /Users/naoki/dev/math/20260108/proj/putnama1_aristotle.lean -o /Users/naoki/dev/math/20260108/.lake/build/lib/lean/putnama1_aristotle.olean -i /Users/naoki/dev/math/20260108/.lake/build/lib/lean/putnama1_aristotle.ilean -c /Users/naoki/dev/math/20260108/.lake/build/ir/putnama1_aristotle.c --setup /Users/naoki/dev/math/20260108/.lake/build/ir/putnama1_aristotle.setup.json --json",
+   "level": "trace"},
+  {"message": "proj/putnama1_aristotle.lean:61:4: Try this:\n  exact rfl",
+   "level": "info"},
+  {"message":
+   "proj/putnama1_aristotle.lean:73:50: Try this:\n  ring_nf!\n  \n  The `ring!` tactic failed to close the goal. Use `ring_nf!` to obtain a normal form.\n    \n  Note that `ring!` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.",
+   "level": "info"},
+  {"message":
+   "proj/putnama1_aristotle.lean:74:19: Try this:\n  ring_nf\n  \n  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.\n    \n  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.",
+   "level": "info"},
+  {"message":
+   "proj/putnama1_aristotle.lean:96:6: Try this:\n  exact fun a b ↦ Nat.ordCompl_mul a b 2",
+   "level": "info"},
+  {"message":
+   "proj/putnama1_aristotle.lean:97:109: This simp argument is unused:\n  Nat.factorization_mul\n\nHint: Omit it from the simp argument list.\n  simp_all +decide ̵[̵ ̵N̵a̵t̵.̵f̵a̵c̵t̵o̵r̵i̵z̵a̵t̵i̵o̵n̵_̵m̵u̵l̵ ̵]̵\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`",
+   "level": "warning"},
+  {"message":
+   "proj/putnama1_aristotle.lean:119:4: Try this:\n  exact Eq.symm (odd_part_recurrence m0 n0 k)",
+   "level": "info"},
+  {"message":
+   "proj/putnama1_aristotle.lean:116:36: unused variable `h`\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`",
+   "level": "warning"},
+  {"message":
+   "proj/putnama1_aristotle.lean:165:6: Try this:\n  exact fun k a ↦ g_eq_one_of_odd_part_eq m0 n0 hdiff k (hK k a)",
+   "level": "info"},
+  {"message":
+   "proj/putnama1_aristotle.lean:159:33: unused variable `hm0`\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`",
+   "level": "warning"},
+  {"message":
+   "proj/putnama1_aristotle.lean:159:48: unused variable `hn0`\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`",
+   "level": "warning"}],
+ "inputs":
+ [["putnama1_aristotle:deps",
+   [["deps",
+     [["proj/putnama1_aristotle:extraDep", [["@proj:extraDep", "1723"]]],
+      ["imports",
+       [["Mathlib transitive imports (legacy)", "6547561361995848057"],
+        ["Mathlib:importAllArts", "952277917019202149"]]]]],
+    ["libs",
+     [["import dynlibs", "1723"],
+      ["package external libraries", "1723"],
+      ["module dynlibs", "1723"],
+      ["module plugins", "1723"]]]]],
+  ["Lean 4.24.0, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b",
+   "1165570713881806064"],
+  ["/Users/naoki/dev/math/20260108/proj/putnama1_aristotle.lean",
+   "12920230232764860425"],
+  ["options",
+   [["-Dpp.unicode.fun=true", "11210593074386665387"],
+    ["-DautoImplicit=false", "5369888039164004816"]]],
+  ["Module.leanArgs: #[]", "1723"]],
+ "depHash": "3716392348538148181"}
